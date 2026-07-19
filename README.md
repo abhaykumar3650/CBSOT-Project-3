@@ -19,7 +19,7 @@ The system converts research papers into vector embeddings, stores them in a FAI
       💬 Prompt Engineering Examples
       
 **🛠️ Technologies Used
-    **  Python
+      Python
       Pandas
       NumPy
       Sentence Transformers
